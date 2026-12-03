@@ -70,7 +70,7 @@ Follow these steps to run the project on your local system.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Sayali-Asalkar/AI_Resume_Analyzer.git
 ```
 
 ### 2. Open the Project Folder
