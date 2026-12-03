@@ -1,0 +1,9 @@
+# AI Resume Analyzer - Project Dependencies
+# Web application
+streamlit>=1.40.0,<2.0.0
+
+# PDF resume processing
+pypdf>=5.0.0,<7.0.0
+
+# DOCX resume processing
+python-docx>=1.1.2,<2.0.0
